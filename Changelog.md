@@ -12,5 +12,5 @@
 
 ***
 
-#Version [19, December 2015]
-*Added Settings.sh (https://github.com/GlitzClaw/GlitzClawJS/commit/eb717371d7fe64a3ec3385f5d8dfec3d14aa6a9c)
+#Version 0.2.1 [19, December 2015]
+*Added Settings.sh [see [here](https://github.com/GlitzClaw/GlitzClawJS/commit/eb717371d7fe64a3ec3385f5d8dfec3d14aa6a9c)]
